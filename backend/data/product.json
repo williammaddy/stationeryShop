@@ -1,0 +1,128 @@
+[
+  {
+    "name": "A4 Sheet Pack",
+    "price": 245.67,
+    "description": "TNPL 75 GSM, good quality A4 sheets, pack of 500.",
+    "ratings": 4.5,
+    "images": [
+      { "image": "/images/products/a4_1.jpg" },
+      { "image": "/images/products/a4_2.jpg" }
+    ],
+    "category": "Papers",
+    "seller": "Om Shanthi Stores",
+    "stock": 12
+  },
+  {
+    "name": "Ballpoint Pen Pack",
+    "price": 15.99,
+    "description": "Smooth writing blue ink pens, pack of 10.",
+    "ratings": 4.2,
+    "images": [
+      { "image": "/images/products/pen_1.jpg" },
+      { "image": "/images/products/pen_2.jpg" }
+    ],
+    "category": "Writing Instruments",
+    "seller": "Stationery World",
+    "stock": 50
+  },
+  {
+    "name": "Notebook - A5",
+    "price": 85.5,
+    "description": "100 pages, ruled A5 notebook with hardcover.",
+    "ratings": 4.6,
+    "images": [
+      { "image": "/images/products/notebook_1.jpg" },
+      { "image": "/images/products/notebook_2.jpg" }
+    ],
+    "category": "Notebooks",
+    "seller": "Om Shanthi Stores",
+    "stock": 30
+  },
+  {
+    "name": "Glue Stick",
+    "price": 40.0,
+    "description": "Non-toxic, 20g glue stick for school and office use.",
+    "ratings": 4.1,
+    "images": [
+      { "image": "/images/products/glue_1.jpg" }
+    ],
+    "category": "Adhesives",
+    "seller": "Creative Supplies",
+    "stock": 25
+  },
+  {
+    "name": "Color Pencils Set",
+    "price": 120.0,
+    "description": "12 vibrant color pencils, smooth and long-lasting.",
+    "ratings": 4.7,
+    "images": [
+      { "image": "/images/products/colors_1.jpg" },
+      { "image": "/images/products/colors_2.jpg" }
+    ],
+    "category": "Art Supplies",
+    "seller": "Artistic Hub",
+    "stock": 15
+  },
+  {
+    "name": "Marker Set",
+    "price": 180.0,
+    "description": "Permanent markers, pack of 6 colors, fine tip.",
+    "ratings": 4.3,
+    "images": [
+      { "image": "/images/products/marker_1.jpg" }
+    ],
+    "category": "Writing Instruments",
+    "seller": "Stationery World",
+    "stock": 20
+  },
+  {
+    "name": "Eraser Pack",
+    "price": 35.0,
+    "description": "Soft erasers for pencil and pen marks, pack of 5.",
+    "ratings": 4.4,
+    "images": [
+      { "image": "/images/products/eraser_1.jpg" }
+    ],
+    "category": "Accessories",
+    "seller": "Om Shanthi Stores",
+    "stock": 40
+  },
+  {
+    "name": "Stapler",
+    "price": 150.0,
+    "description": "Durable desktop stapler with 1000 staples.",
+    "ratings": 4.5,
+    "images": [
+      { "image": "/images/products/stapler_1.jpg" }
+    ],
+    "category": "Office Supplies",
+    "seller": "Creative Supplies",
+    "stock": 10
+  },
+  {
+    "name": "Highlighter Set",
+    "price": 99.0,
+    "description": "Pack of 4 neon highlighters for textbooks.",
+    "ratings": 4.6,
+    "images": [
+      { "image": "/images/products/highlighter_1.jpg" },
+      { "image": "/images/products/highlighter_2.jpg" }
+    ],
+    "category": "Writing Instruments",
+    "seller": "Stationery World",
+    "stock": 35
+  },
+  {
+    "name": "Drawing Pad",
+    "price": 250.0,
+    "description": "A3 size drawing pad, 50 sheets, acid-free paper.",
+    "ratings": 4.8,
+    "images": [
+      { "image": "/images/products/drawingpad_1.jpg" },
+      { "image": "/images/products/drawingpad_2.jpg" }
+    ],
+    "category": "Art Supplies",
+    "seller": "Artistic Hub",
+    "stock": 18
+  }
+]
